@@ -1,2 +1,2 @@
 # bestsite-platform
-THe Vest Site Store Repository
+The Best Site Store Repository
